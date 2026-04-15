@@ -1,0 +1,5 @@
+Question 1: What is java programing language?
+Answer: It is an object oriented programing language used widely for backend and mobile development.
+
+Question 2: Does java support multiple inheritance?
+Answer: No
